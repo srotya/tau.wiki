@@ -2,6 +2,8 @@
 ### In simple terms:
 **You send your log and metric data to Tau in JSON format, write rules to find events of interest and act on them.**
 
+![Simple Dataflow](https://github.com/srotya/tau/blob/gh-pages/images/tau-simpleflow.png)
+
 Acting on an event can be sending an alert (email, webhook etc.) or running code/script (jruby, javascript etc.) or aggregating something in the event (like count unique hostnames over a window of time).
 
 To be more precise, a Rule has condition/s which are evaluated continuously on the Events you send to Tau, if they match the engine can email you, run your code, aggregate something etc.
